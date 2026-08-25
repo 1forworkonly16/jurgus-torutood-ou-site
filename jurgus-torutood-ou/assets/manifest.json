@@ -1,0 +1,9 @@
+{
+  "_comment": "Five slots per rotation. The contact page carries no photograph — it has a form, the hours and the contact rows, and an image there would be an image chosen to fill space (09's reasoning, and it still holds). The two rotations split on the trade itself rather than on mood: r0 is air — spiral ductwork, an air-handling unit, cool grey and architectural; r1 is heat and water — ordered pipe runs, flanged headers, copper. Both cta images are low-key so a single object-position rule holds for either on the near-black band, and r1-cta's warm rim light sits almost exactly on the amber accent.",
+  "rotations": [
+    { "band": "img/r0-band.webp", "about": "img/r0-about.webp",
+      "cta": "img/r0-cta.webp", "services": "img/r0-services.webp", "story": "img/r0-story.webp" },
+    { "band": "img/r1-band.webp", "about": "img/r1-about.webp",
+      "cta": "img/r1-cta.webp", "services": "img/r1-services.webp", "story": "img/r1-story.webp" }
+  ]
+}
