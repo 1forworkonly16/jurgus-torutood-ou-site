@@ -65,8 +65,39 @@ placeholders and the disclosure is what makes that honest. If real hours are
 supplied, narrow the disclosure back to the photography-only form; if real
 photography replaces the stock, drop the photography clause.
 
-The photographs are stock and are **not** their premises. No caption or alt
-text describes them as such — keep it that way.
+The photographs are stock and are **not** their premises, and **not** their
+work. No caption or alt text describes them as either — keep it that way. The
+alt text names what is in the frame and stops there.
+
+## The 2026-08-25 pass — photography and palette
+
+Three photographs and the whole palette changed. Nothing about the business
+changed; no claim was added, removed or reworded.
+
+**Photography.** `r1-band`, `r1-about` and `r1-services` were replaced.
+The old set was grey industrial infrastructure — a ship's painted pipe grid on
+the front page, flanged plant-room headers, a stained concrete wall. Correct
+about pipework, wrong about the customer, who is someone whose bathroom is
+being redone. The new three are warm: a finished bathroom in dark slate and
+oak on the front-page band, a brass mixer on marble in the about slot, a
+copper outlet on a warm wall across the services band. `r1-cta` and
+`r1-story` were already copper in warm light and were kept, so all five now
+read as one set. Sources are Pexels and Unsplash, both free for commercial
+use with no attribution required; nothing from Unsplash+ was used.
+
+The front-page band is framed so the vanity sits at the horizontal centre of
+the master file. That is deliberate: `.bleed img` is `object-fit: cover` with
+`object-position: 50% 50%`, so at a 390px viewport the band shows the middle
+of the frame and nothing else. Recrop it and check the phone, not the desktop.
+
+**Palette.** Every ground and every ink was pulled one step warm, and the
+accent was moved off pure orange toward copper. Against warm photography a
+true grey reads blue; the page was colder than the pictures in it. Contrast
+went up, not down — the floor moved from 5.34:1 to 5.74:1 and every pair
+holds at or above its previous value. The favicon accent moved with the
+palette. If you retune it again, re-measure: `--c-accent` is only legible on
+the dark ground, and an accent fill still carries near-black text, never
+white.
 
 ## Data on the page
 
@@ -93,7 +124,7 @@ Verified before hand-off:
 
 - 20/20 on the project's automated gate, all 4 pages × both languages
 - No horizontal overflow at 1440 / 1180 / 1040 / 834 / 640 / 390 / 360 / 320
-- Contrast floor 5.34:1, nothing below WCAG AA
+- Contrast floor 5.74:1, nothing below WCAG AA
 - Every control has a visible focus ring
 - Zero external network requests; nothing loads from a CDN
 - Cyrillic renders in the real Geist family, not a system fallback
