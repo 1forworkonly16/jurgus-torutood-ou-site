@@ -154,29 +154,35 @@ a { color: inherit; text-decoration: none; }
    ========================================================================= */
 
 :root {
-  /* --- grounds -------------------------------------------------------- */
+  /* --- grounds ---------------------------------------------------------
+     Warmed one step off neutral to sit with the photography, which is oak,
+     brass and near-black slate. The greys were true greys; against a warm
+     photograph a true grey reads blue, and the page looked colder than the
+     pictures hanging in it.
+     ------------------------------------------------------------------- */
   --c-ink: #0e0c0b;            /* near-black, warm. nav, hero, cta, footer   */
-  --c-paper: #f4f3f1;          /* the body between the dark bookends         */
-  --c-steel: #e4e3e0;          /* third tone — the hours/FAQ band            */
+  --c-paper: #f6f3ed;          /* the body between the dark bookends         */
+  --c-steel: #e9e4dc;          /* third tone — the hours/FAQ band            */
 
   /* --- type on each ground -------------------------------------------- */
-  --c-body: #16130f;           /* on paper — 17.0:1                          */
-  --c-muted: #5c5854;          /* on paper — 6.9:1                           */
-  --c-on-ink: #f4f3f1;         /* on ink   — 17.6:1                          */
-  --c-on-ink-muted: #a3a09b;   /* on ink   — 7.6:1                           */
+  --c-body: #16130f;           /* on paper — 16.7:1                          */
+  --c-muted: #5b5550;          /* on paper — 6.6:1, on steel — 5.8:1         */
+  --c-on-ink: #f6f3ed;         /* on ink   — 17.6:1                          */
+  --c-on-ink-muted: #a7a198;   /* on ink   — 7.6:1                           */
 
   /* --- accent, split in two ------------------------------------------
-     The donor's own token is --secondary--orange: #ff9000. Warmed slightly
-     and kept for the dark ground, where it measures 8.3:1. On paper the same
-     value is 2.0:1 — the HousePlan-gold trap, so small text on the light
-     ground uses the darkened cut instead. White on amber is 2.4:1, so an
-     amber fill always carries near-black text, never white. */
-  --c-accent: #ff8a1f;         /* fills, rules, focus rings, dark-band text  */
-  --c-accent-ink: #8a4a06;     /* small accent text on paper — 6.2:1         */
+     The donor's own token is --secondary--orange: #ff9000. Pulled off pure
+     orange toward copper so it belongs to the photographs rather than
+     shouting over them, and kept for the dark ground, where it measures
+     8.7:1. On paper the same value is 2.0:1 — the HousePlan-gold trap, so
+     small text on the light ground uses the darkened cut instead. White on
+     amber is 2.4:1, so an amber fill always carries near-black text. */
+  --c-accent: #ef9a3d;         /* fills, rules, focus rings, dark-band text  */
+  --c-accent-ink: #7f4a12;     /* small accent text on paper — 6.6:1         */
 
   /* --- hairlines. Rule 4: rules, not tinted cards. --------------------- */
-  --c-line: #d9d7d3;
-  --c-line-ink: rgba(244, 243, 241, 0.16);
+  --c-line: #ddd7cc;
+  --c-line-ink: rgba(246, 243, 237, 0.16);
 
   /* --- type ------------------------------------------------------------ */
   --f-display: 'Geist Mono', ui-monospace, 'Cascadia Mono', Menlo, monospace;
@@ -917,7 +923,7 @@ h3 { font-size: var(--fs-h3); }
 </section>
 
 <figure class="banner" style="background: var(--c-ink); padding-bottom: var(--bleed)">
-  <img src="assets/img/r1-services.webp" alt="Peenikesed torutrassid betoonseinal" width="2200" height="846">
+  <img src="assets/img/r1-services.webp" alt="Vasktoru väljavool sooja tooniga seinal" width="2200" height="846">
 </figure>
 
 <!-- The same hairline index as the homepage, run wide. `.index--wide` is
